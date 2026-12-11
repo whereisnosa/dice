@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROLL IT — Dice Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a class="logo">ROLL<span>IT.</span></a>
+    <span class="header-tag">CUSTOM DICE STUDIO</span>
+</header>
+
+<main class="container">
+
+    <section class="intro">
+        <div>
+            <span class="eyebrow">MAKE YOUR OWN RULES</span>
+            <h1>Design your<br><span>own dice.</span></h1>
+            <p>Create, customize and roll dice with your own words and colors.</p>
+        </div>
+        <button id="addDie">+ NEW DIE</button>
+    </section>
+
+    <section class="dice-section">
+        <div class="section-title">
+            <div>
+                <span class="eyebrow">YOUR COLLECTION</span>
+                <h2>My dice</h2>
+            </div>
+            <span id="diceCount">0 DICE</span>
+        </div>
+
+        <div id="diceCollection" class="dice-collection"></div>
+
+        <button id="rollAll" class="roll-all">ROLL ALL DICE ↗</button>
+    </section>
+
+    <section class="editor-section">
+        <div class="section-title">
+            <div>
+                <span class="eyebrow">DICE WORKSHOP</span>
+                <h2 id="editorTitle">Customize your die</h2>
+            </div>
+            <span id="selectedLabel">SELECT A DIE</span>
+        </div>
+
+        <div id="editorContent">
+            <p class="empty">Create or select a die to start customizing.</p>
+        </div>
+    </section>
+
+    <section class="results-section">
+        <div class="section-title">
+            <div>
+                <span class="eyebrow">THE OUTCOME</span>
+                <h2>Roll results</h2>
+            </div>
+            <button id="clearResults">CLEAR</button>
+        </div>
+
+        <div id="results">
+            <p class="empty">Your results will appear here.</p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <span>ROLL IT. / DICE STUDIO</span>
+    <span>YOUR DICE. YOUR RULES.</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
